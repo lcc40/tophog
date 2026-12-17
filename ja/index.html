@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TopHog — Macのリソースを食っているアプリがすぐわかる</title>
+<meta name="description" content="CPUとメモリをいちばん使っているアプリを、アイコンと数値でメニューバーに表示する無料のmacOSリソースモニタ。">
+<meta property="og:title" content="TopHog">
+<meta property="og:description" content="Macのリソースを食っているアプリを、メニューバーですぐに確認できます。">
+<meta property="og:image" content="https://tophog.spree.co.kr/assets/icon-512.png">
+<meta property="og:url" content="https://tophog.spree.co.kr/ja/">
+<meta property="og:locale" content="ja_JP">
+<link rel="canonical" href="https://tophog.spree.co.kr/ja/">
+<link rel="alternate" hreflang="en" href="https://tophog.spree.co.kr/">
+<link rel="alternate" hreflang="ko" href="https://tophog.spree.co.kr/ko/">
+<link rel="alternate" hreflang="ja" href="https://tophog.spree.co.kr/ja/">
+<link rel="alternate" hreflang="x-default" href="https://tophog.spree.co.kr/">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<style>:root { --font: "Noto Sans JP"; }</style>
+
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <img src="/assets/favicon-64.png" alt="">
+    <span class="name">TopHog</span>
+    <nav>
+      <a href="#features">機能</a>
+      <a href="#install">インストール</a>
+      <a href="#privacy">プライバシー</a>
+    </nav>
+    <div class="langs"><a href="/" hreflang="en" onclick="localStorage.setItem('lang','en')">English</a><a href="/ko/" hreflang="ko" onclick="localStorage.setItem('lang','ko')">한국어</a><a href="/ja/" hreflang="ja" onclick="localStorage.setItem('lang','ja')" aria-current="page">日本語</a></div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <img class="appicon" src="/assets/icon-512.png" alt="TopHog">
+        <h1>今、Macのリソースを<br><em>いちばん食っている</em>のは？</h1>
+        <p class="lead">TopHogは、CPUとメモリをいちばん使っているアプリを、アイコンと数値でメニューバーに表示します。ファンが回り始めたら、原因のアプリがすぐにわかります。</p>
+        <a class="download" href="https://github.com/lcc40/tophog/releases/latest/download/TopHog.dmg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+          Mac版を無料ダウンロード
+        </a>
+        <div class="meta">macOS 13以降 · Appleシリコン・Intel対応 · Appleの公証済み</div>
+      </div>
+      <div class="shot">
+        <img src="/assets/screenshot-popover-ja.png" alt="メニューバーのTopHogと、CPU・メモリ使用量の上位5アプリ">
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>メニューバーにひとつ置くだけ</h2>
+      <p class="sub">
+        <span class="bar"><i></i> 43% &nbsp; <i></i> 8.2G</span>
+        &nbsp; CPUとメモリ、それぞれいちばん使っているアプリが常に見えます。
+      </p>
+      <div class="features">
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 15l3-3 3 2 4-5"/></svg></div>
+          <h3>アプリ単位で合算</h3>
+          <p>ChromeやSafariのように多くのプロセスを使うアプリもひとつにまとめ、実際の使用量を表示します。</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+          <h3>上位5つをひと目で</h3>
+          <p>クリックすると、CPUとメモリの上位5アプリが表示されます。リストにポインタを置いている間は順番が固定されるので、押し間違えることがありません。</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg></div>
+          <h3>その場で終了</h3>
+          <p>リストから直接終了でき、応答がないときは強制終了もできます。macOSのシステムコンポーネントは保護されています。</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg></div>
+          <h3>メモリ不足を色でお知らせ</h3>
+          <p>メモリが足りなくなると、数値が黄色や赤に変わります。アクティビティモニタの「メモリプレッシャー」と同じ基準です。</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 17h6"/><circle cx="17" cy="7" r="3"/><circle cx="13" cy="17" r="3"/></svg></div>
+          <h3>表示する項目を選べる</h3>
+          <p>メニューバーには、CPUのみ、メモリのみ、または両方を表示できます。</p>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>軽くて静か</h3>
+          <p>2秒ごとに更新し、Dockにアイコンを出さずメニューバーだけに常駐します。ログイン時に自動で起動することもできます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="alt">
+    <div class="wrap">
+      <h2>インストール</h2>
+      <p class="sub">1分ほどで完了します。</p>
+      <ol class="steps">
+        <li><div><b>TopHog.dmgをダウンロード</b> — 上のダウンロードボタンをクリックします。</div></li>
+        <li><div><b>開いてドラッグ</b> — ダウンロードしたファイルを開き、TopHogを「Applications」フォルダにドラッグします。</div></li>
+        <li><div><b>起動</b> — 「アプリケーション」フォルダからTopHogを起動すると、メニューバーに表示されます。クリックすると詳しいリストが開きます。</div></li>
+      </ol>
+      <p class="note">TopHogはApple Developer IDで署名され、Appleの公証を受けているため、特別な設定なしでそのまま起動できます。新しいバージョンが出るとTopHogがお知らせし、ワンクリックでアップデートできます。</p>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap two">
+      <div class="card">
+        <h3>システム要件</h3>
+        <ul><li>macOS 13 Ventura以降</li><li>Appleシリコン（Mシリーズ）またはIntelプロセッサ搭載のMac</li><li>ほかのアプリの使用量を正確に読み取るためにApp Storeのサンドボックス外で動作するので、App Storeではなくこのサイトで配布しています。</li></ul>
+      </div>
+      <div class="card">
+        <h3>プライバシー</h3>
+        <ul><li>TopHogは、使用状況やデバイスの情報を外部に送信しません。</li><li>新しいバージョンを確認するため1日1回tophog.spree.co.krに接続しますが、送信するのはアプリのバージョンだけです。</li><li>アプリ名やCPU・メモリの使用量は画面に表示するためだけに使い、保存しません。</li><li>このMacに保存されるのは設定（表示方法、アップデートを確認した日時）だけです。</li></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Spree co., Ltd.</span>
+    <span class="spacer"></span>
+    <a href="https://github.com/lcc40/tophog/releases">リリース履歴</a>
+    <a href="https://www.spree.co.kr">Spree</a>
+    <a href="mailto:spree@spree.co.kr">お問い合わせ spree@spree.co.kr</a>
+  </div>
+</footer>
+
+</body>
+</html>

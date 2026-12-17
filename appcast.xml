@@ -3,15 +3,16 @@
   <channel>
     <title>TopHog</title>
     <link>https://tophog.spree.co.kr/</link>
-    <language>ko</language>
     <item>
-      <title>TopHog 0.3.0</title>
-      <pubDate>Thu, 17 Dec 2026 17:35:15 +0900</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>TopHog 0.4.0</title>
+      <pubDate>Thu, 17 Dec 2026 18:15:55 +0900</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>자동 업데이트: 하루 한 번 새 버전을 확인하고, 있으면 알려준 뒤 설치를 누르면 업데이트합니다</li><li>팝오버 헤더의 ⋯ 메뉴에서 &quot;업데이트 확인…&quot;, &quot;TopHog 정보&quot;를 열 수 있습니다</li><li>0.2.x 사용자는 이번 한 번만 사이트에서 직접 받아 설치해 주세요</li></ul>]]></description>
-      <enclosure url="https://github.com/lcc40/tophog/releases/download/v0.3.0/TopHog.dmg" type="application/octet-stream" sparkle:edSignature="CYgeVoFO6sRK939ElWJeJZpK76KjALiAZi8GrcaubGw9P/DJgA11PsIMY3UBzxhRUANE4IayI6CuiFRdFkSIDg==" length="1712344"/>
+      <sparkle:releaseNotesLink>https://tophog.spree.co.kr/release-notes/0.4.0.en.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="ko">https://tophog.spree.co.kr/release-notes/0.4.0.ko.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="ja">https://tophog.spree.co.kr/release-notes/0.4.0.ja.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/lcc40/tophog/releases/download/v0.4.0/TopHog.dmg" type="application/octet-stream" sparkle:edSignature="auJlpg2ZgqAq0SlHKyPMLMGxVUPTVBz3cyTQBFoNDtaqp1KL6pOSrpS5hIWxzEIt4wkHehsdjflvDSoa6hjJAg==" length="1714904"/>
     </item>
   </channel>
 </rss>
