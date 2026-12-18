@@ -139,3 +139,11 @@ footer a { color: var(--muted); }
 
 /* 일본어: 띄어쓰기가 없으므로 keep-all 대신 일본어 줄바꿈 규칙(금칙 처리)을 쓴다 */
 html[lang="ja"] body { word-break: normal; line-break: strict; overflow-wrap: anywhere; }
+
+/* Homebrew 설치 한 줄 */
+.brew { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
+.brew code {
+  font: 13px/1 ui-monospace, "SF Mono", Menlo, monospace;
+  background: #fff; color: var(--plum); border: 1px solid var(--line);
+  padding: 6px 10px; border-radius: 8px; user-select: all; display: inline-block; margin-top: 4px;
+}
