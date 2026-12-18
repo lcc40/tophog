@@ -4,15 +4,15 @@
     <title>TopHog</title>
     <link>https://tophog.spree.co.kr/</link>
     <item>
-      <title>TopHog 0.4.0</title>
-      <pubDate>Thu, 17 Dec 2026 18:15:55 +0900</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <title>TopHog 0.4.1</title>
+      <pubDate>Fri, 18 Dec 2026 12:34:35 +0900</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://tophog.spree.co.kr/release-notes/0.4.0.en.html</sparkle:releaseNotesLink>
-      <sparkle:releaseNotesLink xml:lang="ko">https://tophog.spree.co.kr/release-notes/0.4.0.ko.html</sparkle:releaseNotesLink>
-      <sparkle:releaseNotesLink xml:lang="ja">https://tophog.spree.co.kr/release-notes/0.4.0.ja.html</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/lcc40/tophog/releases/download/v0.4.0/TopHog.dmg" type="application/octet-stream" sparkle:edSignature="auJlpg2ZgqAq0SlHKyPMLMGxVUPTVBz3cyTQBFoNDtaqp1KL6pOSrpS5hIWxzEIt4wkHehsdjflvDSoa6hjJAg==" length="1714904"/>
+      <sparkle:releaseNotesLink>https://tophog.spree.co.kr/release-notes/0.4.1.en.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="ko">https://tophog.spree.co.kr/release-notes/0.4.1.ko.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="ja">https://tophog.spree.co.kr/release-notes/0.4.1.ja.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/lcc40/tophog/releases/download/v0.4.1/TopHog.dmg" type="application/octet-stream" sparkle:edSignature="E2BHapkQ20ojmfLtL5p7vZqFwvYG8ozCNTH4hJ+GH1+Wq4JrQ06RkgnF34BkqhhhYECX/nu/NLI2lZqYDTZjDQ==" length="1729240"/>
     </item>
   </channel>
 </rss>
